@@ -1,0 +1,2 @@
+# rull
+portofolio nasrul gantenk
